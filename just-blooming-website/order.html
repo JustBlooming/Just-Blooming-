@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build Your Order | Just Blooming Keepsake Jewelry</title>
+<meta name="description" content="Choose your keepsake ring, pendant or charm, metal, size and add-ons, and send your order to Just Blooming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/catalog.js" defer></script>
+<script src="js/order.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="logo" href="index.html"><b>Just Blooming</b><small>KEEPSAKE JEWELRY</small></a>
+  <nav class="nav" aria-label="Main"><a href="index.html">← Back to home</a></nav>
+</header>
+
+<main id="main" class="wrap" style="padding-bottom: 88px">
+  <h1 style="font-size: clamp(42px, 6vw, 56px)">Build your keepsake</h1>
+  <p class="muted" style="font-size: 17px; max-width: 640px; margin: 12px 0 0">Choose your piece and every detail, then send your order. Nothing is charged here — Just Blooming will review your order and email you a secure Square invoice.</p>
+
+  <div id="done" class="form-status ok hidden" role="status" tabindex="-1" style="margin-top: 32px; font-size: 17px">
+    <strong>Thank you — your order was sent!</strong><br>
+    Just Blooming will review the details and email you a Square invoice. If you don't hear back in a couple of days, please send a message on <a href="https://www.facebook.com/share/1DzFuPYceH/">Facebook</a>.
+  </div>
+
+  <form id="order-form" class="order-layout" novalidate>
+    <div class="order-form">
+
+      <fieldset class="panel">
+        <legend>1. Choose your piece</legend>
+        <div class="pills" id="cat-pills" role="radiogroup" aria-label="Type of piece"></div>
+        <label class="field">Design
+          <select id="design" name="design_index"></select>
+        </label>
+        <div id="metal-wrap" class="hidden">
+          <div class="field" style="margin-bottom: 8px" id="metal-label">Metal</div>
+          <div class="pills" id="metal-pills" role="radiogroup" aria-labelledby="metal-label"></div>
+        </div>
+        <label class="field" id="size-wrap">Ring size
+          <select id="size" name="ring_size" style="max-width: 260px"></select>
+        </label>
+      </fieldset>
+
+      <fieldset class="panel">
+        <legend>2. Your keepsake</legend>
+        <p class="muted" style="margin: 0 0 14px; font-size: 14px">Choose everything you'd like included.</p>
+        <div class="pills" id="materials"></div>
+      </fieldset>
+
+      <fieldset class="panel">
+        <legend>3. Add-ons</legend>
+        <div class="grid2">
+          <label class="field" id="chain-wrap">Chain
+            <select id="chain" name="chain"></select>
+          </label>
+          <label class="field">Add a stacker ring
+            <select id="stacker" name="stacker"></select>
+          </label>
+          <label class="field">Birthstone charms ($10 each)
+            <select id="stones" name="birthstone_charms"></select>
+          </label>
+          <label class="field">Birth months
+            <input type="text" id="months" name="birth_months" placeholder="e.g. March, July" maxlength="120">
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel">
+        <legend>4. Your details</legend>
+        <div class="grid2">
+          <label class="field">Name *
+            <input type="text" id="name" name="name" autocomplete="name" required maxlength="100">
+          </label>
+          <label class="field">Email *
+            <input type="email" id="email" name="email" autocomplete="email" required maxlength="150">
+          </label>
+          <label class="field">Phone (optional)
+            <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="30">
+          </label>
+        </div>
+        <label class="field">Anything else? (engraving ideas, colors, glitter, dates)
+          <textarea id="notes" name="notes" maxlength="1500"></textarea>
+        </label>
+        <!-- Spam trap: real people never see or fill this -->
+        <div class="hp" aria-hidden="true">
+          <label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <label class="checkbox">
+          <input type="checkbox" id="consent" required>
+          <span>I agree that Just Blooming can use my information to fill this order and contact me about it. See the <a href="privacy.html">privacy note</a>.</span>
+        </label>
+      </fieldset>
+    </div>
+
+    <aside class="summary" aria-live="polite">
+      <h2>Your order</h2>
+      <div id="sum-lines"></div>
+      <div id="sum-details" class="sum-details"></div>
+      <div class="sum-line" style="border-top: 1px solid #5A4C4D; padding-top: 12px"><span>Subtotal</span><span id="sum-sub"></span></div>
+      <div class="sum-line sum-discount hidden" id="sum-disc-row"><span>Christmas special (20% off $100+)</span><span id="sum-disc"></span></div>
+      <div class="sum-total"><span>Estimated total</span><b id="sum-total"></b></div>
+      <p class="small"><span id="promo-hint"></span> Shipping not included. Final price confirmed by Just Blooming.</p>
+      <div id="error" class="form-status err hidden" role="alert"></div>
+      <button type="submit" class="btn btn-pink" id="submit">Send my order</button>
+      <p class="small">You'll get a Square invoice by email after your order is reviewed. No card details are collected on this site.</p>
+    </aside>
+  </form>
+</main>
+
+<footer class="site-footer">
+  <b>Just Blooming</b>
+  <span><a href="mailto:justbloomingjewelry@gmail.com">justbloomingjewelry@gmail.com</a> · Greensburg, Indiana · <a href="privacy.html">Privacy</a> · © 2026</span>
+</footer>
+</body>
+</html>
