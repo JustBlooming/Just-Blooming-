@@ -8,7 +8,7 @@ var P = function (name, detail, prices, photo) { return { name: name, detail: de
 var CATALOG = {
   ring: {
     title: 'Keepsake rings', page: 'rings.html',
-    intro: 'Breastmilk, ashes and other keepsakes set in sterling silver and gold-filled rings — more than 30 settings to choose from.',
+    intro: 'Breastmilk, ashes and other keepsakes set in sterling silver and gold-filled rings — nearly 30 settings to choose from.',
     gallery: [
       { src: 'images/stone-ring.jpg', alt: 'Oval keepsake ring with a twisted silver border, worn on a hand' },
       { src: 'images/blossom-ring.jpg', alt: 'Oval keepsake ring with pink flecks and a small birthstone' },
@@ -22,10 +22,10 @@ var CATALOG = {
       P('Infinity', '2mm', { SS: 80 }), P('Willow', 'marquise half band', { SS: 80 }), P('Cherish', '6x8', { SS: 80 }),
       P('Nurture', '5x7', { SS: 80 }), P('Bouquet', '7mm', { SS: 85 }), P('Wild Bouquet', '5x7mm', { SS: 85 }),
       P('Echo', '8mm', { SS: 85 }), P('Multi Stone', 'birthstone', { SS: 85 }), P('Precious', '4x6', { GF: 85 }),
-      P('Adore', '6x8', { GF: 90 }), P('Blossom', '6x8mm', { 'Mixed metal': 90 }, 'images/blossom-ring.jpg'), P('Rainbow', '6x8', { SS: 90 }),
+      P('Adore', '6x8', { GF: 90 }), P('Rainbow', '6x8', { SS: 90 }),
       P('Harmony', '8x10mm', { SS: 95 }), P('Lumina', '4mm', { SS: 95 }), P('Comfort', '8mm', { SS: 100 }),
       P('Grace', '6x8', { SS: 100 }), P('Meadow', '6mm', { SS: 100 }), P('Amorette', '8mm heart', { SS: 100 }),
-      P('Stone', '8x10', { SS: 110 }, 'images/stone-ring.jpg'), P('Warmth', '8mm', { GF: 125 }), P('Ember', '6x8', { GF: 125 }),
+      P('Warmth', '8mm', { GF: 125 }), P('Ember', '6x8', { GF: 125 }),
       P('Zora', '6x8mm', { SS: 130 })
     ]
   },
@@ -62,8 +62,8 @@ var CATALOG = {
       { src: 'images/heart-connector.jpg', alt: 'White heart keepsake connector in sterling silver' }
     ],
     items: [
-      P('Connector', '4x6mm', { SS: 35, GF: 40 }), P('Little Bar connector', '3x6mm', { SS: 35 }),
-      P('Heart connector', '6mm', { SS: 45 }, 'images/heart-connector.jpg'), P('Birth-flower stamp', '5mm', { SS: 15, GF: 20 }),
+      P('4x6 connector', '4x6mm', { SS: 35, GF: 40 }), P('Little Bar connector', '3x6mm', { SS: 35 }),
+      P('Birth-flower stamp', '5mm', { SS: 15, GF: 20 }),
       P('Heart birthstone charm', '', { SS: 10, GF: 15 }), P('Birthstone charm', '', { SS: 10, GF: 10 })
     ]
   }
