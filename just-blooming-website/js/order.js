@@ -5,7 +5,7 @@ var FORM_ENDPOINT = 'https://formspree.io/f/mjywdvld';
 
 document.addEventListener('DOMContentLoaded', function () {
   var CATS = [['ring', 'Keepsake ring'], ['stacker', 'Stacker ring'], ['pendant', 'Pendant'], ['charm', 'Connector or charm']];
-  var MATERIALS = ['Breastmilk', 'Cremation ashes', 'Clothing or fabric', 'Hair', 'Other (add a note)'];
+  var MATERIALS = ['Breastmilk', 'Ashes', 'Hair', 'Clothing or baby hat', 'Umbilical cord', 'Pregnancy test cap', 'Pictures', 'Dried flowers', 'Crushed gemstones', 'Dirt or sand', 'Other (add a note)'];
   var SIZES = ['Not sure yet', '4', '4.5', '5', '5.5', '6', '6.5', '7', '7.5', '8', '8.5', '9', '9.5', '10', '10.5', '11', '11.5', '12'];
 
   var $ = function (id) { return document.getElementById(id); };
@@ -95,6 +95,8 @@ document.addEventListener('DOMContentLoaded', function () {
     if (isRing) details.push('Ring size: ' + $('size').value);
     details.push('Keepsake: ' + (mats.length ? mats.join(', ') : 'none'));
     if ($('months').value.trim()) details.push('Birth months: ' + $('months').value.trim());
+    var del = form.querySelector('input[name="delivery"]:checked');
+    if (del) details.push('Delivery: ' + del.value);
     return { lines: lines, sub: sub, discount: discount, total: sub - discount, details: details, showChain: showChain, isRing: isRing };
   }
 
@@ -173,6 +175,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var idx = CATS.map(function (c) { return c[0]; }).indexOf(preCat);
     $('cat-pills').querySelectorAll('input')[idx].checked = true;
   }
+  form.querySelectorAll('input[name="delivery"]').forEach(function (i) { i.addEventListener('change', update); });
   fillDesigns();
   if (preDesign && CATALOG[state.cat].items[Number(preDesign)]) $('design').value = String(Number(preDesign));
   update();
