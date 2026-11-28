@@ -22,11 +22,11 @@
 
 <main id="main" class="wrap" style="padding-bottom: 88px">
   <h1 style="font-size: clamp(42px, 6vw, 56px)">Build your keepsake</h1>
-  <p class="muted" style="font-size: 17px; max-width: 640px; margin: 12px 0 0">Choose your piece and every detail, then send your order. Nothing is charged here — Just Blooming will review your order and email you a secure Square invoice.</p>
+  <p class="muted" style="font-size: 17px; max-width: 640px; margin: 12px 0 0">Choose your piece and every detail, then send your order. Nothing is charged here. I'll review your order, then send a secure Square invoice if you're shipping — or you can pay at drop-off if you're local.</p>
 
   <div id="done" class="form-status ok hidden" role="status" tabindex="-1" style="margin-top: 32px; font-size: 17px">
     <strong>Thank you — your order was sent!</strong><br>
-    Just Blooming will review the details and email you a Square invoice. If you don't hear back in a couple of days, please send a message on <a href="https://www.facebook.com/share/1DzFuPYceH/">Facebook</a>.
+    I'll review the details and get back to you by email with next steps. If you don't hear back in a couple of days, please send a message on <a href="https://www.facebook.com/share/1DzFuPYceH/">Facebook</a>.
   </div>
 
   <form id="order-form" class="order-layout" novalidate>
@@ -91,6 +91,11 @@
         <div class="hp" aria-hidden="true">
           <label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
         </div>
+        <div class="field" style="margin-bottom: 8px" id="delivery-label">Shipping or local?</div>
+        <div class="pills" role="radiogroup" aria-labelledby="delivery-label">
+          <label><input type="radio" name="delivery" value="Ship to me (US only)" checked><span>Ship to me (US only)</span></label>
+          <label><input type="radio" name="delivery" value="Local drop-off &amp; pickup (Greensburg)"><span>Local drop-off &amp; pickup (Greensburg)</span></label>
+        </div>
         <label class="checkbox">
           <input type="checkbox" id="consent" required>
           <span>I agree that Just Blooming can use my information to fill this order and contact me about it. See the <a href="privacy.html">privacy note</a>.</span>
@@ -108,7 +113,7 @@
       <p class="small"><span id="promo-hint"></span> Shipping not included. Final price confirmed by Just Blooming.</p>
       <div id="error" class="form-status err hidden" role="alert"></div>
       <button type="submit" class="btn btn-pink" id="submit">Send my order</button>
-      <p class="small">You'll get a Square invoice by email after your order is reviewed. No card details are collected on this site.</p>
+      <p class="small">Shipping orders get a secure Square invoice by email after review; local orders pay at drop-off. No card details are collected on this site.</p>
     </aside>
   </form>
 </main>
