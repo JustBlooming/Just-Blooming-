@@ -24,14 +24,14 @@ var CATALOG = {
       { src: 'images/just-blooming-new-photos/ring-floret-side.jpg', alt: 'Side view of a floret ring with a birthstone' }
     ],
     items: [
-      P('Elegant Heart', '6mm', { SS: 70 }), P('Aura', '5x7mm', { SS: 70 }), P('La Luna', '5mm', { SS: 75 }, 'images/just-blooming-new-photos/ring-round-side-stones.jpg'),
+      P('Elegant Heart', '6mm', { SS: 70 }, 'images/just-blooming-new-photos/new-photos/ring-elegant-heart.jpg'), P('Aura', '5x7mm', { SS: 70 }, 'images/just-blooming-new-photos/new-photos/ring-aura.jpg'), P('La Luna', '5mm', { SS: 75 }, 'images/just-blooming-new-photos/ring-round-side-stones.jpg'),
       P('Western Rose', '6x8mm', { SS: 75 }, 'images/just-blooming-new-photos/ring-western-rose.jpg'), P('Balanced', '6mm heart', { SS: 75 }), P('Shimmer', '4x6', { SS: 75 }, 'images/just-blooming-new-photos/ring-shimmer.jpg'),
-      P('Inlay', '2–3mm', { SS: 75 }), P('Floret', '5mm, birthstone', { SS: 80 }, 'images/just-blooming-new-photos/ring-floret.jpg'), P('Wink', '6mm', { SS: 80 }),
+      P('Inlay', '2–3mm', { SS: 75 }, 'images/just-blooming-new-photos/new-photos/ring-inlay.jpg'), P('Floret', '5mm, birthstone', { SS: 80 }, 'images/just-blooming-new-photos/ring-floret.jpg'), P('Wink', '6mm', { SS: 80 }, 'images/just-blooming-new-photos/new-photos/ring-wink.jpg'),
       P('Infinity', '2mm', { SS: 80 }), P('Willow', '2x4 marquise half band', { SS: 80 }), P('Cherish', '6x8', { SS: 80 }, 'images/just-blooming-new-photos/ring-cherish.jpg'),
-      P('Nurture', '5x7', { SS: 80 }), P('Bouquet', '7mm', { SS: 85 }), P('Wild Bouquet', '5x7mm', { SS: 85 }),
+      P('Nurture', '5x7', { SS: 80 }, 'images/just-blooming-new-photos/new-photos/ring-nurture.jpg'), P('Bouquet', '7mm', { SS: 85 }), P('Wild Bouquet', '5x7mm', { SS: 85 }),
       P('Echo', '8mm', { SS: 85 }), P('Multi Stone', 'birthstone', { SS: 85 }, 'images/just-blooming-new-photos/ring-multi-stone.jpg'), P('Precious', '4x6', { GF: 85 }, 'images/just-blooming-new-photos/ring-precious.jpg'),
       P('Adore', '6x8', { GF: 90 }, 'images/just-blooming-new-photos/ring-adore.jpg'), P('Rainbow', '6x8', { SS: 90 }, 'images/just-blooming-new-photos/ring-rainbow.jpg'), P('Blossom', '6x8mm', { 'Mixed metal': 90 }, 'images/blossom-ring.jpg'),
-      P('Harmony', '8x10mm', { SS: 95 }), P('Lumina', '4mm', { SS: 95 }), P('Comfort', '8mm', { SS: 100 }, 'images/just-blooming-new-photos/ring-comfort.jpg'),
+      P('Harmony', '8x10mm', { SS: 95 }), P('Lumina', '4mm', { SS: 95 }, 'images/just-blooming-new-photos/new-photos/ring-lumina.jpg'), P('Comfort', '8mm', { SS: 100 }, 'images/just-blooming-new-photos/ring-comfort.jpg'),
       P('Grace', '6x8', { SS: 100 }), P('Meadow', '6mm', { SS: 100 }), P('Amorette', '8mm heart', { SS: 100 }), P('Stone', '8x10', { SS: 110 }, 'images/just-blooming-new-photos/ring-stone-setting.jpg'),
       P('Warmth', '8mm', { GF: 125 }), P('Ember', '6x8', { GF: 125 }),
       P('Zora', '6x8mm', { SS: 130 })
@@ -40,12 +40,17 @@ var CATALOG = {
   stacker: {
     title: 'Stacker rings', page: 'stackers.html',
     intro: 'Twists, florals, bubbles and birthstone bands to wear alongside your keepsake ring.',
-    gallery: [],
+    gallery: [
+      { src: 'images/just-blooming-new-photos/new-photos/stacker-birthstone-gf.jpg', alt: 'Gold-filled birthstone stacker rings worn together' },
+      { src: 'images/just-blooming-new-photos/new-photos/stacker-chain.jpg', alt: 'Gold-filled braided chain stacker ring' },
+      { src: 'images/just-blooming-new-photos/new-photos/stacker-elegant-flower.jpg', alt: 'Sterling silver elegant flower stacker ring' },
+      { src: 'images/just-blooming-new-photos/new-photos/stacker-birthstone.jpg', alt: 'Sterling silver birthstone stacker rings' }
+    ],
     items: [
-      P('Birthstone stacker', '2mm', { SS: 25, GF: 30 }), P('Twist', '', { SS: 30, GF: 40 }),
-      P('Flower', '', { SS: 30, GF: 40 }), P('Chain', '', { SS: 30, GF: 40 }),
+      P('Birthstone stacker', '2mm', { SS: 25, GF: 30 }, 'images/just-blooming-new-photos/new-photos/stacker-birthstone.jpg'), P('Twist', '', { SS: 30, GF: 40 }),
+      P('Flower', '', { SS: 30, GF: 40 }, 'images/just-blooming-new-photos/new-photos/stacker-flower.jpg'), P('Chain', '', { SS: 30, GF: 40 }, 'images/just-blooming-new-photos/new-photos/stacker-chain.jpg'),
       P('3 Stacker Hammered', '', { SS: 30, GF: 40 }), P('3 Stacker Bubble', '', { SS: 50, GF: 60 }),
-      P('5 Stacker Mixed', '', { SS: 70, GF: 80 }), P('Elegant Flower', '', { SS: 30 }),
+      P('5 Stacker Mixed', '', { SS: 70, GF: 80 }), P('Elegant Flower', '', { SS: 30 }, 'images/just-blooming-new-photos/new-photos/stacker-elegant-flower.jpg'),
       P('Flower Pattern', '', { SS: 30 })
     ]
   },
@@ -61,12 +66,12 @@ var CATALOG = {
       { src: 'images/heart-pendant.jpg', alt: 'Round blush pendant with a heart design' }
     ],
     items: [
-      P('Modest', '4mm', { SS: 50 }), P('Emerald', '6x8mm', { SS: 65 }), P('Pure', '8mm', { SS: 65 }), P('Classic', '8x10mm', { SS: 65 }),
-      P('Sol', '8mm', { GF: 70 }), P('Amber', '6x8mm', { GF: 70 }), P('Briolette', '8x10mm CZ', { SS: 75 }),
-      P('Halo', '6mm CZ', { SS: 75 }), P('Cradle', '17mm', { SS: 75 }), P('Haven', '5mm', { SS: 75 }), P('Evermore', '7mm slider', { SS: 80 }),
+      P('Modest', '4mm', { SS: 50 }, 'images/just-blooming-new-photos/new-photos/pendant-modest.jpg'), P('Emerald', '6x8mm', { SS: 65 }, 'images/just-blooming-new-photos/new-photos/pendant-emerald.jpg'), P('Pure', '8mm', { SS: 65 }, 'images/just-blooming-new-photos/new-photos/pendant-pure.jpg'), P('Classic', '8x10mm', { SS: 65 }, 'images/just-blooming-new-photos/new-photos/pendant-classic.jpg'),
+      P('Sol', '8mm', { GF: 70 }, 'images/just-blooming-new-photos/new-photos/pendant-sol.jpg'), P('Amber', '6x8mm', { GF: 70 }, 'images/just-blooming-new-photos/new-photos/pendant-amber.jpg'), P('Briolette', '8x10mm CZ', { SS: 75 }, 'images/just-blooming-new-photos/new-photos/pendant-briolette.jpg'),
+      P('Halo', '6mm CZ', { SS: 75 }), P('Cradle', '17mm', { SS: 75 }, 'images/just-blooming-new-photos/new-photos/pendant-cradle.jpg'), P('Haven', '5mm', { SS: 75 }), P('Evermore', '7mm slider', { SS: 80 }, 'images/just-blooming-new-photos/new-photos/pendant-evermore.jpg'),
       P('Wildflower', '10mm', { SS: 80 }, 'images/just-blooming-new-photos/pendant-wildflower.jpg'), P('Amore', '6mm slider', { SS: 80 }), P('Dog Paw', 'chain included', { SS: 80 }),
       P('Radiant', '8mm CZ', { SS: 85 }), P('Glimmer', '8x10mm CZ', { SS: 90 }, 'images/just-blooming-new-photos/pendant-glimmer.jpg'),
-      P('Embraced', '5mm slider', { SS: 90 }), P('Essence', '6x8mm CZ', { SS: 90 })
+      P('Embraced', '5mm slider', { SS: 90 }, 'images/just-blooming-new-photos/new-photos/pendant-embraced.jpg'), P('Essence', '6x8mm CZ', { SS: 90 }, 'images/just-blooming-new-photos/new-photos/pendant-essence.jpg')
     ]
   },
   charm: {
@@ -80,8 +85,8 @@ var CATALOG = {
     ],
     items: [
       P('4x6 connector', '4x6mm', { SS: 35, GF: 40 }, 'images/just-blooming-new-photos/connector-4x6-gold.jpg'), P('Little Bar connector', '3x6mm', { SS: 35 }), P('Heart connector', '6mm', { SS: 45 }),
-      P('Birth-flower stamp', '5mm', { SS: 15, GF: 20 }),
-      P('Heart birthstone charm', '', { SS: 10, GF: 15 }), P('Birthstone charm', '', { SS: 10, GF: 10 })
+      P('Birth-flower stamp', '5mm', { SS: 15, GF: 20 }, 'images/just-blooming-new-photos/new-photos/charm-birth-flower.jpg'),
+      P('Heart birthstone charm', '', { SS: 10, GF: 15 }, 'images/just-blooming-new-photos/new-photos/charm-heart-birthstone.jpg'), P('Birthstone charm', '', { SS: 10, GF: 10 }, 'images/just-blooming-new-photos/new-photos/charm-birthstone.jpg')
     ]
   }
 };
