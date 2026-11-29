@@ -24,17 +24,16 @@ var CATALOG = {
       { src: 'images/just-blooming-new-photos/ring-floret-side.jpg', alt: 'Side view of a floret ring with a birthstone' }
     ],
     items: [
-      P('Elegant Heart', '6mm', { SS: 70 }, 'images/just-blooming-new-photos/new-photos/ring-elegant-heart.jpg'), P('Aura', '5x7mm', { SS: 70 }, 'images/just-blooming-new-photos/new-photos/ring-aura.jpg'), P('La Luna', '5mm', { SS: 75 }, 'images/just-blooming-new-photos/ring-round-side-stones.jpg'),
+      P('Aura', '5x7mm', { SS: 70 }, 'images/just-blooming-new-photos/new-photos/ring-aura.jpg'), P('La Luna', '5mm', { SS: 75 }, 'images/just-blooming-new-photos/ring-round-side-stones.jpg'),
       P('Western Rose', '6x8mm', { SS: 75 }, 'images/just-blooming-new-photos/ring-western-rose.jpg'), P('Balanced', '6mm heart', { SS: 75 }), P('Shimmer', '4x6', { SS: 75 }, 'images/just-blooming-new-photos/ring-shimmer.jpg'),
-      P('Inlay', '2–3mm', { SS: 75 }, 'images/just-blooming-new-photos/new-photos/ring-inlay.jpg'), P('Floret', '5mm, birthstone', { SS: 80 }, 'images/just-blooming-new-photos/ring-floret.jpg'), P('Wink', '6mm', { SS: 80 }, 'images/just-blooming-new-photos/new-photos/ring-wink.jpg'),
+      P('Floret', '5mm, birthstone', { SS: 80 }, 'images/just-blooming-new-photos/ring-floret.jpg'), P('Wink', '6mm', { SS: 80 }, 'images/just-blooming-new-photos/new-photos/ring-wink.jpg'),
       P('Infinity', '2mm', { SS: 80 }), P('Willow', '2x4 marquise half band', { SS: 80 }), P('Cherish', '6x8', { SS: 80 }, 'images/just-blooming-new-photos/ring-cherish.jpg'),
       P('Nurture', '5x7', { SS: 80 }, 'images/just-blooming-new-photos/new-photos/ring-nurture.jpg'), P('Bouquet', '7mm', { SS: 85 }), P('Wild Bouquet', '5x7mm', { SS: 85 }),
-      P('Echo', '8mm', { SS: 85 }), P('Multi Stone', 'birthstone', { SS: 85 }, 'images/just-blooming-new-photos/ring-multi-stone.jpg'), P('Precious', '4x6', { GF: 85 }, 'images/just-blooming-new-photos/ring-precious.jpg'),
+      P('Echo', '8mm', { SS: 85 }), P('Multi Stone', 'birthstone', { SS: 85 }, 'images/just-blooming-new-photos/ring-multi-stone.jpg'), P('Precious', '4x6', { GF: 85 }, 'images/just-blooming-new-photos/ring-precious.jpg'), P('Elegant Heart', '6mm', { SS: 85 }),
       P('Adore', '6x8', { GF: 90 }, 'images/just-blooming-new-photos/ring-adore.jpg'), P('Rainbow', '6x8', { SS: 90 }, 'images/just-blooming-new-photos/ring-rainbow.jpg'), P('Blossom', '6x8mm', { 'Mixed metal': 90 }, 'images/blossom-ring.jpg'),
-      P('Harmony', '8x10mm', { SS: 95 }), P('Lumina', '4mm', { SS: 95 }, 'images/just-blooming-new-photos/new-photos/ring-lumina.jpg'), P('Comfort', '8mm', { SS: 100 }, 'images/just-blooming-new-photos/ring-comfort.jpg'),
+      P('Harmony', '8x10mm', { SS: 95 }), P('Lumina', '6mm prong setting', { SS: 100 }), P('Comfort', '8mm', { SS: 100 }, 'images/just-blooming-new-photos/ring-comfort.jpg'),
       P('Grace', '6x8', { SS: 100 }), P('Meadow', '6mm', { SS: 100 }), P('Amorette', '8mm heart', { SS: 100 }), P('Stone', '8x10', { SS: 110 }, 'images/just-blooming-new-photos/ring-stone-setting.jpg'),
-      P('Warmth', '8mm', { GF: 125 }), P('Ember', '6x8', { GF: 125 }),
-      P('Zora', '6x8mm', { SS: 130 })
+      P('Warmth', '8mm', { GF: 125 }), P('Ember', '6x8', { GF: 125 })
     ]
   },
   stacker: {
