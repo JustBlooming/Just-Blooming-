@@ -10,20 +10,28 @@ var CATALOG = {
     title: 'Keepsake rings', page: 'rings.html',
     intro: 'Breastmilk, ashes and other keepsakes set in sterling silver and gold-filled rings — nearly 30 settings to choose from.',
     gallery: [
-      { src: 'images/stone-ring.jpg', alt: 'Oval keepsake ring with a twisted silver border, worn on a hand' },
-      { src: 'images/blossom-ring.jpg', alt: 'Oval keepsake ring with pink flecks and a small birthstone' },
-      { src: 'images/round-ring.jpg', alt: 'Round keepsake ring worn on a hand' },
-      { src: 'images/ring-inclusions.jpg', alt: 'Keepsake ring with colorful inclusions' }
+      { src: 'images/just-blooming-new-photos/ring-adore.jpg', alt: 'Gold-filled oval keepsake ring with pink flecks' },
+      { src: 'images/just-blooming-new-photos/ring-western-rose.jpg', alt: 'Keepsake ring filled with crushed gemstones' },
+      { src: 'images/just-blooming-new-photos/ring-cherish.jpg', alt: 'Hammered silver ring with a pink-glitter keepsake' },
+      { src: 'images/just-blooming-new-photos/ring-shimmer.jpg', alt: 'Sparkly textured band with a keepsake stone' },
+      { src: 'images/just-blooming-new-photos/ring-precious.jpg', alt: 'Small gold oval keepsake ring' },
+      { src: 'images/just-blooming-new-photos/ring-gold-blue.jpg', alt: 'Gold ring with blue-flecked keepsake' },
+      { src: 'images/just-blooming-new-photos/ring-silver-stripe.jpg', alt: 'Silver keepsake ring with a glitter stripe' },
+      { src: 'images/just-blooming-new-photos/ring-gold-red.jpg', alt: 'Gold keepsake ring with red flakes' },
+      { src: 'images/just-blooming-new-photos/ring-teardrop-twist.jpg', alt: 'Teardrop keepsake on a twisted band' },
+      { src: 'images/just-blooming-new-photos/ring-cherish-2.jpg', alt: 'Hammered silver keepsake ring' },
+      { src: 'images/blossom-ring.jpg', alt: 'Oval keepsake ring with pink flecks and a birthstone' },
+      { src: 'images/just-blooming-new-photos/ring-floret-side.jpg', alt: 'Side view of a floret ring with a birthstone' }
     ],
     items: [
       P('Elegant Heart', '6mm', { SS: 70 }), P('Aura', '5x7mm', { SS: 70 }), P('La Luna', '5mm', { SS: 75 }),
-      P('Western Rose', '6x8mm', { SS: 75 }), P('Balanced', '6mm heart', { SS: 75 }), P('Shimmer', '4x6', { SS: 75 }),
-      P('Inlay', '2–3mm', { SS: 75 }), P('Floret', '5mm, birthstone', { SS: 80 }), P('Wink', '6mm', { SS: 80 }),
-      P('Infinity', '2mm', { SS: 80 }), P('Willow', 'marquise half band', { SS: 80 }), P('Cherish', '6x8', { SS: 80 }),
+      P('Western Rose', '6x8mm', { SS: 75 }, 'images/just-blooming-new-photos/ring-western-rose.jpg'), P('Balanced', '6mm heart', { SS: 75 }), P('Shimmer', '4x6', { SS: 75 }, 'images/just-blooming-new-photos/ring-shimmer.jpg'),
+      P('Inlay', '2–3mm', { SS: 75 }), P('Floret', '5mm, birthstone', { SS: 80 }, 'images/just-blooming-new-photos/ring-floret.jpg'), P('Wink', '6mm', { SS: 80 }),
+      P('Infinity', '2mm', { SS: 80 }), P('Willow', 'marquise half band', { SS: 80 }), P('Cherish', '6x8', { SS: 80 }, 'images/just-blooming-new-photos/ring-cherish.jpg'),
       P('Nurture', '5x7', { SS: 80 }), P('Bouquet', '7mm', { SS: 85 }), P('Wild Bouquet', '5x7mm', { SS: 85 }),
-      P('Echo', '8mm', { SS: 85 }), P('Multi Stone', 'birthstone', { SS: 85 }), P('Precious', '4x6', { GF: 85 }),
-      P('Adore', '6x8', { GF: 90 }), P('Rainbow', '6x8', { SS: 90 }),
-      P('Harmony', '8x10mm', { SS: 95 }), P('Lumina', '4mm', { SS: 95 }), P('Comfort', '8mm', { SS: 100 }),
+      P('Echo', '8mm', { SS: 85 }), P('Multi Stone', 'birthstone', { SS: 85 }, 'images/just-blooming-new-photos/ring-multi-stone.jpg'), P('Precious', '4x6', { GF: 85 }, 'images/just-blooming-new-photos/ring-precious.jpg'),
+      P('Adore', '6x8', { GF: 90 }, 'images/just-blooming-new-photos/ring-adore.jpg'), P('Rainbow', '6x8', { SS: 90 }, 'images/just-blooming-new-photos/ring-rainbow.jpg'),
+      P('Harmony', '8x10mm', { SS: 95 }), P('Lumina', '4mm', { SS: 95 }), P('Comfort', '8mm', { SS: 100 }, 'images/just-blooming-new-photos/ring-comfort.jpg'),
       P('Grace', '6x8', { SS: 100 }), P('Meadow', '6mm', { SS: 100 }), P('Amorette', '8mm heart', { SS: 100 }),
       P('Warmth', '8mm', { GF: 125 }), P('Ember', '6x8', { GF: 125 }),
       P('Zora', '6x8mm', { SS: 130 })
@@ -45,13 +53,17 @@ var CATALOG = {
     title: 'Pendants', page: 'pendants.html',
     intro: 'Teardrops, hearts, halos and sliders to hold your keepsake close. Add a sterling silver or gold-filled chain.',
     gallery: [
-      { src: 'images/pendant-centered.jpg', alt: 'Teardrop keepsake pendant worn on a sage sweater' },
-      { src: 'images/heart-pendant.jpg', alt: 'Round blush keepsake pendant with a heart design' }
+      { src: 'images/pendant-centered.jpg', alt: 'Teardrop pendant worn on a sage sweater' },
+      { src: 'images/just-blooming-new-photos/pendant-wildflower.jpg', alt: 'Round pendant with two birthstone charms' },
+      { src: 'images/just-blooming-new-photos/pendant-teardrop-rope.jpg', alt: 'Teardrop keepsake pendant with a rope border' },
+      { src: 'images/just-blooming-new-photos/pendant-oval-blue.jpg', alt: 'Oval pendant with blue and pink glitter' },
+      { src: 'images/just-blooming-new-photos/pendant-oval-sparkle.jpg', alt: 'Oval pendant with a sparkle edge' },
+      { src: 'images/heart-pendant.jpg', alt: 'Round blush pendant with a heart design' }
     ],
     items: [
       P('Modest', '4mm', { SS: 50 }), P('Emerald', '6x8mm', { SS: 65 }), P('Briolette', '8x10mm CZ', { SS: 75 }),
       P('Halo', '6mm CZ', { SS: 75 }), P('Cradle', '17mm', { SS: 75 }), P('Evermore', '7mm slider', { SS: 80 }),
-      P('Wildflower', '10mm', { SS: 80 }), P('Amore', '6mm slider', { SS: 80 }), P('Glimmer', '8x10mm CZ', { SS: 90 }),
+      P('Wildflower', '10mm', { SS: 80 }, 'images/just-blooming-new-photos/pendant-wildflower.jpg'), P('Amore', '6mm slider', { SS: 80 }), P('Glimmer', '8x10mm CZ', { SS: 90 }, 'images/just-blooming-new-photos/pendant-glimmer.jpg'),
       P('Embraced', '5mm slider', { SS: 90 })
     ]
   },
@@ -59,10 +71,13 @@ var CATALOG = {
     title: 'Connectors & charms', page: 'charms.html',
     intro: 'Keepsake connectors for bracelets and anklets, plus birthstone and birth-flower charms to add to any piece.',
     gallery: [
-      { src: 'images/heart-connector.jpg', alt: 'White heart keepsake connector in sterling silver' }
+      { src: 'images/heart-connector.jpg', alt: 'White heart keepsake connector' },
+      { src: 'images/just-blooming-new-photos/connector-round.jpg', alt: 'Round silver keepsake connector' },
+      { src: 'images/just-blooming-new-photos/connector-4x6-gold.jpg', alt: 'Gold-filled oval keepsake connector' },
+      { src: 'images/just-blooming-new-photos/bracelet-gold-connector.jpg', alt: 'Gold bracelet with an oval connector' }
     ],
     items: [
-      P('4x6 connector', '4x6mm', { SS: 35, GF: 40 }), P('Little Bar connector', '3x6mm', { SS: 35 }),
+      P('4x6 connector', '4x6mm', { SS: 35, GF: 40 }, 'images/just-blooming-new-photos/connector-4x6-gold.jpg'), P('Little Bar connector', '3x6mm', { SS: 35 }),
       P('Birth-flower stamp', '5mm', { SS: 15, GF: 20 }),
       P('Heart birthstone charm', '', { SS: 10, GF: 15 }), P('Birthstone charm', '', { SS: 10, GF: 10 })
     ]
